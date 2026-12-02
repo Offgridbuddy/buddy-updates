@@ -1,1 +1,0 @@
-Melissa connection test — 2026-12-02. This file proves the GitHub App connection can write to the buddy-updates shelf. It will be deleted right after the read-back check.
